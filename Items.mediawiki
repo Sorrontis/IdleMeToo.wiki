@@ -35,28 +35,103 @@
 | Wp 4
 | Wp 4
 |-
+<!--Sec 2 & 3-->
 | rowspan="2" | Sec 2
 | rowspan="2" | Helm 3
-| Ar 1
+| Ar 5
 | rowspan="2" | Shi 3
-| Wp 1
-| Wp 1
+| Wp 5
+| Wp 5
 | rowspan="4" | Am 2
 | rowspan="4" | Rg 2
 |-
-| Ar 2
-| Wp 2
-| Wp 2
+| Ar 6
+| Wp 6
+| Wp 6
 |-
 | rowspan="2" | Sec 3
 | rowspan="2" | Helm 4
-| Ar 3
+| Ar 7
 | rowspan="2" | Shi 4
-| Wp 3
-| Wp 3
+| Wp 7
+| Wp 7
 |-
-| Ar 4
-| Wp 4
-| Wp 4
+| Ar 8
+| Wp 8
+| Wp 8
 |-
+<!--Sec 4 & 5-->
+| rowspan="2" | Sec 4
+| rowspan="2" | Helm 5
+| Ar 9
+| rowspan="2" | Shi 5
+| Wp 9
+| Wp 9
+| rowspan="4" | Am 3
+| rowspan="4" | Rg 3
+|-
+| Ar 10
+| Wp 10
+| Wp 10
+|-
+| rowspan="2" | Sec 5
+| rowspan="2" | Helm 6
+| Ar 11
+| rowspan="2" | Shi 6
+| Wp 11
+| Wp 11
+|-
+| Ar 12
+| Wp 12
+| Wp 12
+|-
+<!--Sec 6 & 7-->
+| rowspan="2" | Sec 6
+| rowspan="2" | Helm 7
+| Ar 13
+| rowspan="2" | Shi 7
+| Wp 13
+| Wp 13
+| rowspan="4" | Am 4
+| rowspan="4" | Rg 4
+|-
+| Ar 14
+| Wp 14
+| Wp 14
+|-
+| rowspan="2" | Sec 7
+| rowspan="2" | Helm 8
+| Ar 15
+| rowspan="2" | Shi 8
+| Wp 15
+| Wp 15
+|-
+| Ar 16
+| Wp 16
+| Wp 16
+|-
+<!--Sec 8 & 9 -->
+| rowspan="2" | Sec 8
+| rowspan="2" | Helm 9
+| Ar 17
+| rowspan="2" | Shi 9
+| Wp 17
+| Wp 17
+| rowspan="4" | Am 5
+| rowspan="4" | Rg 5
+|-
+| Ar 18
+| Wp 18
+| Wp 18
+|-
+| rowspan="2" | Sec 9
+| rowspan="2" | Helm 10
+| Ar 19
+| rowspan="2" | Shi 10
+| Wp 19
+| Wp 19
+|-
+| Ar 20
+| Wp 20
+| Wp 20
 |}
