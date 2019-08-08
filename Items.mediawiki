@@ -1,4 +1,4 @@
-*Items Unlocked Per Section
+===Equippeable Items===
 
 
 {| class="wikitable floatright"
@@ -135,3 +135,18 @@
 | Wp 20
 | Wp 20
 |}
+
+* Special Helms
+
+* Special Armours
+
+* Special Shields
+
+* Special Weapons
+- Lizardman Axe (1-handed)
+
+===Potions===
+
+
+
+===Runes===
