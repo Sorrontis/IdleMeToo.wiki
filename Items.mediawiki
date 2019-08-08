@@ -1,0 +1,62 @@
+*Items Unlocked Per Section
+
+
+{| class="wikitable floatright"
+| Section
+| Helm
+| Armour
+| Shield
+| Weapon (1-handed)
+| Weapon (2-handed)
+| Amulet
+| Ring
+|-
+| rowspan="2" | Sec 0
+| rowspan="2" | Helm 1
+| Ar 1
+| rowspan="2" | Shi 1
+| Wp 1
+| Wp 1
+| rowspan="4" | Am 1
+| rowspan="4" | Rg 1
+|-
+| Ar 2
+| Wp 2
+| Wp 2
+|-
+| rowspan="2" | Sec 1
+| rowspan="2" | Helm 2
+| Ar 3
+| rowspan="2" | Shi 2
+| Wp 3
+| Wp 3
+|-
+| Ar 4
+| Wp 4
+| Wp 4
+|-
+| rowspan="2" | Sec 2
+| rowspan="2" | Helm 3
+| Ar 1
+| rowspan="2" | Shi 3
+| Wp 1
+| Wp 1
+| rowspan="4" | Am 2
+| rowspan="4" | Rg 2
+|-
+| Ar 2
+| Wp 2
+| Wp 2
+|-
+| rowspan="2" | Sec 3
+| rowspan="2" | Helm 4
+| Ar 3
+| rowspan="2" | Shi 4
+| Wp 3
+| Wp 3
+|-
+| Ar 4
+| Wp 4
+| Wp 4
+|-
+|}
