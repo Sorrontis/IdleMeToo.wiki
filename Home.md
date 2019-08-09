@@ -1,6 +1,7 @@
 Welcome to the IdleMeToo wiki!
 
-How does this work?
+
+
 
 
 Version Notes : [Changes](https://github.com/Sorrontis/IdleMeToo/wiki/Version-Notes)
