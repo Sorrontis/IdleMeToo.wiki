@@ -15,8 +15,9 @@ The following changes have been made to the game:
 * Modification -- Crafting recipe for magic upgrade less of a gamble.
 
 * (Statistically) Unique Monsters in Section
-* (10) Defiled Temple = ??
+* (10) Defiled Temple = 73
 * (All) Super Unique Monsters = 1+
+
 
 
 :star: Change Log (Version 1.3.d) :star: 
@@ -137,7 +138,6 @@ The following changes have been made to the game:
 
 
 ***
-
 :star: Change Log (Version 1.2) :star: 
 The Item Update
 The following changes have been made to the game:
